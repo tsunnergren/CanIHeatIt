@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-gray-900 bg-gray-50 antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply leading-tight;
+  }
+}
+
+@layer components {
+  .section-heading {
+    @apply text-2xl font-bold text-gray-900 mb-6;
+  }
+
+  .card {
+    @apply bg-white rounded-xl border border-gray-200 p-6;
+  }
+
+  .prose-guide p {
+    @apply text-gray-700 leading-relaxed mb-4;
+  }
+
+  .prose-guide ul {
+    @apply space-y-2 text-gray-700;
+  }
+
+  .prose-guide li {
+    @apply flex gap-2 items-start;
+  }
+}
